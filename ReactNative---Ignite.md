@@ -1,0 +1,17 @@
+Some scraps from getting started...
+```
+volta install node@14.16.1
+
+LOCATION=$(volta which node)
+LOCATION=$(dirname $LOCATION)
+LOCATION=$(dirname $LOCATION)
+export PATH="$LOCATION/bin:$PATH"
+export LDFLAGS="-L$LOCATION/lib"
+export CPPFLAGS="-I/usr/local/opt/node@14/include"
+
+npx ignite-cli new IgnitePlayground
+
+
+# Make sure to deactive "automatically manage profiles"
+# run `fastlane match` and then `fastlane build` in ios
+```
