@@ -1,6 +1,6 @@
 Some scraps from getting started...
 ```
-volta install node@14.16.1
+volta install node@14.17 # note this is what changes often
 
 LOCATION=$(volta which node)
 LOCATION=$(dirname $LOCATION)
